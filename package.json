@@ -1,0 +1,23 @@
+{
+  "name": "ai-multi-agent",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/index.js"
+  },
+  "dependencies": {
+    "cheerio": "^1.0.0-rc.12",
+    "docx": "^8.5.0",
+    "dotenv": "^16.4.5",
+    "fast-xml-parser": "^4.3.2",
+    "js-yaml": "^4.1.0",
+    "mammoth": "^1.6.0",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^20.12.7",
+    "typescript": "^5.4.5"
+  }
+}
